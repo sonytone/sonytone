@@ -2,7 +2,7 @@
 
 **Technical Architect & Senior Software Engineer** · 17+ years building scalable, cloud-native systems · Pune, India
 
-I design and deliver microservices platforms end to end: architecture and requirements first, then secure, tested, containerised delivery through CI/CD into production with observability. I've led cross-functional teams of 6–10 engineers across mobile, backend, QA, UI/UX, and DevOps.
+I design and deliver microservices platforms end to end: architecture and requirements first, then secure, tested, containerised delivery through CI/CD into production with observability. I've led cross-functional teams of 6–10 engineers across mobile, backend, QA, UI/UX, and DevOps. I'm now building AI applications with local and cloud LLMs and retrieval-augmented generation.
 
 ---
 **Highlights**
@@ -11,17 +11,27 @@ I design and deliver microservices platforms end to end: architecture and requir
 - Contributed to Outlook for Android at Microsoft India R&D, serving 100M+ daily active users
 - Engineered CI/CD pipelines and full-stack observability across distributed services, with SLO tracking and alerting, and led incident diagnosis and RCA for production failures
 
-<img width="1200" height="720" alt="highlights" src="https://github.com/user-attachments/assets/d9129cd0-8730-4844-b7be-bd0803339059" />
+<img width="1200" height="740" alt="highlights_ai_first" src="https://github.com/user-attachments/assets/1ae25526-2e40-40ed-be8a-dd28b08895ab" />
 
 ## 🔭 Currently
 
 - Technical Architect, independent (November 2025 – present)
+- Building AI applications with local and cloud LLMs, RAG pipelines, and vector databases
 - Open to **Technical Architect, Solutions Architect, and Engineering Lead** roles, remote or hybrid
 - Focused on architecture-first design, AI-accelerated engineering, and reliable cloud-native delivery
+
+## 🤖 Featured Project: AI Application with Local and Cloud LLMs and RAG
+
+A question-answering application built on a retrieval-augmented generation (RAG) pipeline. It works with both local and cloud LLMs.
+
+- Built a question-answering application using local and cloud LLMs with a retrieval-augmented generation pipeline.
+- Cleaned and chunked source documents, then stored embeddings in a vector database for semantic retrieval.
+- Built the pipeline so the local and cloud model backends can be swapped without changing the retrieval layer.
 
 ## 🧠 What I work on
 
 - **Architecture:** microservices, event-driven design, API gateway and integration patterns, system design, design patterns
+- **AI & data**: LLM integration (local and cloud), RAG pipelines, vector databases, embeddings, data cleaning and chunking, AI agent frameworks
 - **Backend & messaging:** Java, Spring Boot, GoLang, Kotlin, Python, Kafka, RabbitMQ, REST, gRPC
 - **Cloud & platforms:** AWS, GCP, Azure, Kubernetes, Docker, Terraform, Ansible
 - **Delivery:** CI/CD (GitHub Actions, Jenkins), TDD, test automation, Agile/Scrum
